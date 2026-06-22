@@ -1,0 +1,6 @@
+{
+  "name": "Simulador de Performance",
+  "description": "Simulador de modelos organizacionais e performance",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
